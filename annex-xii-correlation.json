@@ -1,0 +1,35 @@
+{
+  "source": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+  "corrigendum": "https://eur-lex.europa.eu/eli/reg/2023/1230/corrigendum/2023-07-04/oj",
+  "guideUrl": "https://dossure.com/en/guides/machinery-directive-2006-42-ec",
+  "repealDate": "2027-01-20",
+  "annexes": [
+    { "directive_2006_42_ec": "Annex I (General principles & 1.1.1)", "regulation_2023_1230": "Annex III, Part A & Part B", "topic": "Definitions and general principles of essential health and safety requirements" },
+    { "directive_2006_42_ec": "Annex I, Sections 1.1.2–1.1.8", "regulation_2023_1230": "Annex III, Chapter 1", "topic": "General essential health and safety requirements" },
+    { "directive_2006_42_ec": "Annex I, Sections 2–6", "regulation_2023_1230": "Annex III, Chapters 2–6", "topic": "Supplementary requirements by machine category or hazard" },
+    { "directive_2006_42_ec": "Annex II, Parts A and B", "regulation_2023_1230": "Annex V, Parts A and B", "topic": "Declaration of conformity and declaration of incorporation" },
+    { "directive_2006_42_ec": "Annex III", "regulation_2023_1230": null, "topic": "CE marking graphic (Regulation refers to Art. 30 of (EC) No 765/2008 via Art. 23)" },
+    { "directive_2006_42_ec": "Annex IV", "regulation_2023_1230": "Annex I", "topic": "Categories of machinery subject to specific conformity assessment procedures" },
+    { "directive_2006_42_ec": "Annex V", "regulation_2023_1230": "Annex II", "topic": "Indicative list of safety components" },
+    { "directive_2006_42_ec": "Annex VI", "regulation_2023_1230": "Annex XI", "topic": "Assembly instructions for partly completed machinery" },
+    { "directive_2006_42_ec": "Annex VII, Parts A and B", "regulation_2023_1230": "Annex IV, Parts A and B", "topic": "Technical documentation" },
+    { "directive_2006_42_ec": "Annex VIII (with Art. 12(3)(a))", "regulation_2023_1230": "Annex VI", "topic": "Internal production control (Module A)" },
+    { "directive_2006_42_ec": "Annex VIII point 3 (with Art. 12(3)(b))", "regulation_2023_1230": "Annex VIII", "topic": "Conformity to type based on internal production control (Module C)" },
+    { "directive_2006_42_ec": "Annex IX", "regulation_2023_1230": "Annex VII", "topic": "EU type-examination (Module B)" },
+    { "directive_2006_42_ec": "Annex X", "regulation_2023_1230": "Annex IX", "topic": "Full quality assurance (Module H)" },
+    { "directive_2006_42_ec": "Annex XI", "regulation_2023_1230": "Article 30", "topic": "Requirements for notified bodies" },
+    { "directive_2006_42_ec": null, "regulation_2023_1230": "Annex X", "topic": "Unit verification (Module G) — new in Regulation (EU) 2023/1230" }
+  ],
+  "keyArticles": [
+    { "directive_2006_42_ec": "Article 1", "regulation_2023_1230": "Article 2", "topic": "Scope" },
+    { "directive_2006_42_ec": "Article 2", "regulation_2023_1230": "Article 3", "topic": "Definitions" },
+    { "directive_2006_42_ec": "Article 5", "regulation_2023_1230": "Articles 10 and 11", "topic": "Obligations of manufacturers (machinery and partly completed machinery)" },
+    { "directive_2006_42_ec": "Article 7", "regulation_2023_1230": "Article 20(1)", "topic": "Presumption of conformity and harmonised standards" },
+    { "directive_2006_42_ec": "Article 12", "regulation_2023_1230": "Article 25", "topic": "Conformity assessment procedures" },
+    { "directive_2006_42_ec": "Article 13", "regulation_2023_1230": "Article 11", "topic": "Procedure for partly completed machinery" },
+    { "directive_2006_42_ec": "Article 14", "regulation_2023_1230": "Articles 26 to 42", "topic": "Notified bodies" },
+    { "directive_2006_42_ec": "Article 16", "regulation_2023_1230": "Articles 23 and 24", "topic": "CE marking" },
+    { "directive_2006_42_ec": "Article 25", "regulation_2023_1230": "Article 51", "topic": "Repeal" },
+    { "directive_2006_42_ec": "Article 28–29", "regulation_2023_1230": "Article 54", "topic": "Entry into force and application" }
+  ]
+}

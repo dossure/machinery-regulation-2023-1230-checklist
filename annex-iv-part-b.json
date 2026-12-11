@@ -1,0 +1,24 @@
+{
+  "act": "Regulation (EU) 2023/1230",
+  "annex": "Annex IV, Part B",
+  "scope": "Relevant technical documentation for partly completed machinery",
+  "applicationDate": "2027-01-20",
+  "retentionYears": 10,
+  "source": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+  "guideUrl": "https://dossure.com/en/guides/declaration-of-incorporation",
+  "items": [
+    { "point": "a", "requirement": "Complete description of the partly completed machinery and of its intended function when incorporated into or assembled with machinery or other partly completed machinery or equipment." },
+    { "point": "b", "requirement": "Risk assessment documentation demonstrating the procedure carried out, including applicable Annex III essential requirements, protective measures implemented and, where appropriate, residual risks." },
+    { "point": "c", "requirement": "Design and manufacturing drawings and schemes of the partly completed machinery and of its components, sub-assemblies and circuits." },
+    { "point": "d", "requirement": "Descriptions and explanations necessary for the understanding of the drawings and schemes in point (c) and of the operation of the partly completed machinery." },
+    { "point": "e", "requirement": "References of harmonised standards (Article 20(1)) or common specifications (Article 20(3)) applied, specifying parts applied if partial." },
+    { "point": "f", "requirement": "Where harmonised standards or common specifications were not applied or only partially applied, descriptions of the other technical specifications applied." },
+    { "point": "g", "requirement": "Reports and/or results of design calculations, tests, inspections and examinations." },
+    { "point": "h", "requirement": "Description of the means used during production to ensure conformity with the design specifications." },
+    { "point": "i", "requirement": "Copy of the assembly instructions for partly completed machinery set out in Annex XI." },
+    { "point": "j", "requirement": "For series manufacture, internal measures to ensure the partly completed machinery remains in conformity with the essential requirements applied." },
+    { "point": "k", "requirement": "Source code or programming logic of safety-related software, on a reasoned request from a competent national authority." },
+    { "point": "l", "requirement": "For sensor-fed, remotely driven or autonomous partly completed machinery where safety-related operations are controlled by sensor data, description of characteristics, capabilities, limitations, data, development, testing and validation." },
+    { "point": "m", "requirement": "Results of research and tests on components, fittings or the partly completed machinery to determine whether it can be assembled and incorporated safely." }
+  ]
+}
