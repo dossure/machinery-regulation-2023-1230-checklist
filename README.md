@@ -15,6 +15,22 @@ Maintained by [Dossure](https://dossure.com) — browser-based technical file pr
 | [`annex-iv-part-a.json`](./annex-iv-part-a.json) | All 15 elements (`(a)`–`(o)`) of Annex IV, Part A (machinery and related products), mapped to Directive 2006/42/EC Annex VII, Part A. |
 | [`annex-iv-part-b.json`](./annex-iv-part-b.json) | All 13 elements (`(a)`–`(m)`) of Annex IV, Part B (partly completed machinery), mapped to Directive 2006/42/EC Annex VII, Part B. |
 | [`annex-xii-correlation.json`](./annex-xii-correlation.json) | Correlation table (Annex XII) mapping Directive 2006/42/EC annexes and key articles to Regulation (EU) 2023/1230. |
+| [`templates/`](./templates) | Risk assessment template for machinery to EN ISO 12100 as an Excel file, in English, German, Dutch and Turkish. |
+
+---
+
+## Risk assessment template (Excel)
+
+One workbook per language, no macros:
+
+- [English](./templates/dossure-risk-assessment-template-en.xlsx)
+- [Deutsch](./templates/dossure-risikobeurteilung-vorlage-de.xlsx)
+- [Nederlands](./templates/dossure-risicobeoordeling-sjabloon-nl.xlsx)
+- [Türkçe](./templates/dossure-risk-degerlendirmesi-sablonu-tr.xlsx)
+
+The first sheet records the limits of the machine. The second sheet has one row per hazard: life phase, task, hazardous situation, initial risk, protective measure and its step, the Annex III requirement, verification and residual risk. The columns cover what Annex IV, Part A, point (b) asks for. The example rows describe a fictional pallet wrapper; replace or delete them.
+
+The method is explained in the [guide to risk assessment under EN ISO 12100](https://dossure.com/en/guides/risk-assessment-iso-12100).
 
 ---
 
@@ -64,4 +80,4 @@ All browser tools run locally with no file upload and no account required:
 
 ## License
 
-Data and checklist files are released under [CC0 1.0 Universal](./LICENSE).
+Data, checklist and template files are released under [CC0 1.0 Universal](./LICENSE).
